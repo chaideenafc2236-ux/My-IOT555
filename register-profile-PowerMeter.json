@@ -1,0 +1,51 @@
+{
+  "name": "PowerMeter",
+  "vendor": null,
+  "model": null,
+  "registers": [
+    {
+      "tag_code": "Vavg",
+      "name": "Vavg",
+      "unit": "V",
+      "register_address": 3025,
+      "register_type": "holding",
+      "data_type": "float32",
+      "is_accumulate": false
+    },
+    {
+      "tag_code": "Iavg",
+      "name": "Iavg",
+      "unit": "A",
+      "register_address": 3009,
+      "register_type": "holding",
+      "data_type": "float32",
+      "is_accumulate": false
+    },
+    {
+      "tag_code": "Active Power Total",
+      "name": "Active Power Total",
+      "unit": "kW",
+      "register_address": 3059,
+      "register_type": "holding",
+      "data_type": "float32",
+      "is_accumulate": false
+    },
+    {
+      "tag_code": "Power Factor Total",
+      "name": "Power Factor Total",
+      "register_address": 3083,
+      "register_type": "holding",
+      "data_type": "float32",
+      "is_accumulate": false
+    },
+    {
+      "tag_code": "Energy Delivered",
+      "name": "Energy Delivered",
+      "unit": "kWh",
+      "register_address": 2699,
+      "register_type": "holding",
+      "data_type": "float32",
+      "is_accumulate": true
+    }
+  ]
+}
